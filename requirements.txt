@@ -3,3 +3,8 @@ pandas
 openpyxl
 st-gsheets-connection
 xlsxwriter
+streamlit
+pandas
+openpyxl
+xlsxwriter
+PyGithub
